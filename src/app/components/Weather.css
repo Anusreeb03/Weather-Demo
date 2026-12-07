@@ -1,0 +1,46 @@
+.weather-container {
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 30px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin: 25px 0;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.search-box button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+.weather-card {
+  margin-top: 25px;
+  padding: 25px;
+  border-radius: 12px;
+  background: #eaf2ff;
+  color: #1e293b;
+}
+
+.weather-card h1 {
+  font-size: 45px;
+}
+
+.error {
+  color: red;
+}
